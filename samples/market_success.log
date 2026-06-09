@@ -1,0 +1,4 @@
+2026-06-09 10:15:30 | INFO | cli | Incoming CLI request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None}
+2026-06-09 10:15:30 | INFO | client | API request payload: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-06-09 10:15:31 | INFO | client | API response: {'orderId': 100000001, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'executedQty': '0.001', 'avgPrice': '70125.40'}
+2026-06-09 10:15:31 | INFO | cli | Order completed successfully: order_id=100000001 status=FILLED

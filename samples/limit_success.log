@@ -1,0 +1,4 @@
+2026-06-09 10:20:00 | INFO | cli | Incoming CLI request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'quantity': '0.001', 'price': '120000', 'stop_price': None}
+2026-06-09 10:20:00 | INFO | client | API request payload: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '120000', 'timeInForce': 'GTC', 'newOrderRespType': 'RESULT'}
+2026-06-09 10:20:01 | INFO | client | API response: {'orderId': 100000002, 'symbol': 'BTCUSDT', 'status': 'NEW', 'executedQty': '0', 'avgPrice': '0.00'}
+2026-06-09 10:20:01 | INFO | cli | Order completed successfully: order_id=100000002 status=NEW

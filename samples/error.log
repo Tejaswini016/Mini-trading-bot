@@ -1,0 +1,4 @@
+2026-06-09 10:25:00 | INFO | cli | Incoming CLI request: {'symbol': 'INVALID', 'side': 'BUY', 'order_type': 'MARKET', 'quantity': '0.001', 'price': None, 'stop_price': None}
+2026-06-09 10:25:00 | INFO | client | API request payload: {'symbol': 'INVALID', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-06-09 10:25:01 | ERROR | client | Binance API failure: code=-1121 message=Invalid symbol.
+2026-06-09 10:25:01 | ERROR | cli | Order failed: Binance rejected the order: Invalid symbol.
